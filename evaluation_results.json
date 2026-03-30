@@ -1,0 +1,112 @@
+{
+    "timestamp": "2026-03-29 21:41:53",
+    "dataset": "img",
+    "results": {
+        "sift": {
+            "feature_detection": {
+                "num_keypoints_per_image": [
+                    16712,
+                    16805,
+                    14373,
+                    15063
+                ],
+                "avg_keypoints": 15738.25,
+                "total_keypoints": 62953
+            },
+            "matching": {
+                "matches_per_pair": [
+                    1740,
+                    1094,
+                    2236
+                ],
+                "match_ratio_per_pair": [
+                    0.10411680229775012,
+                    0.07611493773046685,
+                    0.15556947053503095
+                ],
+                "avg_matches": 1690.0,
+                "total_matches": 5070
+            },
+            "ransac": {
+                "inliers_per_pair": [
+                    986,
+                    506,
+                    829
+                ],
+                "inlier_ratio_per_pair": [
+                    0.5666666666666667,
+                    0.4625228519195612,
+                    0.37075134168157425
+                ],
+                "avg_inliers": 773.6666666666666,
+                "total_inliers": 2321
+            },
+            "output_quality": {
+                "sharpness": 656.130262603438,
+                "resolution": "7656x1051",
+                "width": 7656,
+                "height": 1051,
+                "total_pixels": 8046456
+            },
+            "performance": {
+                "processing_time": 30.41417121887207
+            },
+            "success": true
+        },
+        "orb": {
+            "feature_detection": {
+                "num_keypoints_per_image": [
+                    8000,
+                    8000,
+                    8000,
+                    8000
+                ],
+                "avg_keypoints": 8000.0,
+                "total_keypoints": 32000
+            },
+            "matching": {
+                "matches_per_pair": [
+                    1614,
+                    1067,
+                    1998
+                ],
+                "match_ratio_per_pair": [
+                    0.20175,
+                    0.133375,
+                    0.24975
+                ],
+                "avg_matches": 1559.6666666666667,
+                "total_matches": 4679
+            },
+            "ransac": {
+                "inliers_per_pair": [
+                    721,
+                    400,
+                    1031
+                ],
+                "inlier_ratio_per_pair": [
+                    0.44671623296158613,
+                    0.37488284910965325,
+                    0.516016016016016
+                ],
+                "avg_inliers": 717.3333333333334,
+                "total_inliers": 2152
+            },
+            "output_quality": {
+                "sharpness": 727.0024261158281,
+                "resolution": "6981x1051",
+                "width": 6981,
+                "height": 1051,
+                "total_pixels": 7337031
+            },
+            "performance": {
+                "processing_time": 18.437767028808594
+            },
+            "success": true
+        },
+        "comparison": {
+            "psnr_between_methods": 12.529638812201057,
+            "ssim_between_methods": 0.30838867420538013
+        }
+    }
+}

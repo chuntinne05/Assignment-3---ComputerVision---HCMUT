@@ -1,0 +1,3 @@
+- Dùng cylindrical_warp() khi ảnh đầu vào là Camera xoay quanh một trục cố định, góc nhìn tổng thể cực rộng.
+- Các ảnh trong folder img kh dùng cylindrical_warp().
+- Đã visualize kết quả của các bước.
